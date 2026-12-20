@@ -43,8 +43,8 @@ module PageObjects
       JS
 
       def force_fallback
-        page.driver.with_playwright_page do |playwright_page|
-          playwright_page.add_init_script(script: FORCE_FALLBACK_SCRIPT)
+        page.driver.with_browser_page do |browser_page|
+          browser_page.add_init_script(script: FORCE_FALLBACK_SCRIPT)
         end
       end
 
